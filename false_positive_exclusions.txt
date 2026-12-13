@@ -12,7 +12,6 @@ DeviantArt
 Discord.bio
 GaiaOnline
 GeeksforGeeks
-Gravatar
 Hashnode
 Hubski
 Instapaper
@@ -31,10 +30,10 @@ RocketTube
 Scribd
 SlideShare
 Spotify
+Trakt
 TryHackMe
 Velomania
 Vero
-Wikipedia
 YandexMusic
 authorSTREAM
 dailykos
@@ -46,4 +45,5 @@ mercadolivre
 opennet
 phpRU
 social.tchncs.de
+threads
 xHamster
