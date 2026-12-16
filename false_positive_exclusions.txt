@@ -1,11 +1,8 @@
-APClips
 Airliners
 AniWorld
 Apple Developer
 Apple Discussions
 Archive.org
-BabyRu
-Blogger
 Championat
 Chatujme.cz
 Codolio
@@ -19,7 +16,6 @@ Hubski
 Instapaper
 LinkedIn
 Linktree
-LushStories
 Memrise
 ObservableHQ
 Odysee
@@ -32,11 +28,10 @@ RocketTube
 Scribd
 SlideShare
 Spotify
+Trakt
 TryHackMe
 Velomania
-Venmo
 Vero
-Wikipedia
 YandexMusic
 authorSTREAM
 dailykos
