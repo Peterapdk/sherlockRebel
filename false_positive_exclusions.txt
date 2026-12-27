@@ -4,15 +4,15 @@ AniWorld
 Apple Developer
 Apple Discussions
 Archive.org
-Championat
+BabyRu
 Chatujme.cz
 Codolio
 Cracked Forum
-DeviantArt
 Discord.bio
 GaiaOnline
 GeeksforGeeks
 Hashnode
+Houzz
 Hubski
 Instapaper
 Kongregate
@@ -23,7 +23,9 @@ Memrise
 Minecraft
 ObservableHQ
 Odysee
+OurDJTalk
 PCGamer
+Pornhub
 Rarible
 Realmeye
 Reddit
@@ -42,10 +44,8 @@ authorSTREAM
 dailykos
 fixya
 hunting
-igromania
 interpals
 mercadolivre
 opennet
-phpRU
 social.tchncs.de
 xHamster
