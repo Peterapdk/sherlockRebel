@@ -1,14 +1,16 @@
-APClips
 Airliners
 AniWorld
 Apple Developer
 Apple Discussions
 Archive.org
+BabyRu
+Blogger
 Championat
 Chatujme.cz
 Codecademy
 Codolio
 Cracked Forum
+DMOJ
 DeviantArt
 Discord.bio
 GaiaOnline
@@ -21,7 +23,6 @@ LinkedIn
 Linktree
 LushStories
 Memrise
-Minecraft
 ObservableHQ
 Odysee
 PCGamer
@@ -47,4 +48,3 @@ interpals
 mercadolivre
 opennet
 social.tchncs.de
-xHamster
